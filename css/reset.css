@@ -1,0 +1,42 @@
+/* Reset CSS básico */
+
+/* Zera margens e paddings */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Remove listas padrão */
+ul, ol {
+  list-style: none;
+}
+
+/* Remove sublinhado de links */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Remove bordas de imagens e elementos inline */
+img, picture, video, canvas, svg {
+  display: block;
+  max-width: 100%;
+}
+
+/* Normaliza fontes */
+body, input, button, textarea, select {
+  font: inherit;
+}
+
+/* Melhora renderização de fontes em navegadores */
+body {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Tabela básica */
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+}
